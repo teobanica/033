@@ -1,0 +1,26 @@
+{
+  "title": "A brief initiation to quantum graphs",
+  "description": "<p>We develop graph theory over the finite quantum spaces, with the quantum graphs being defined in the simplest possible way, as arbitrary adjacency matrices <i>d</i> over the quantum space of vertices, the usual conditions, undirected, real, without loops, simple, being formulated in terms of the composition, the adjoint, the Hadamard product and the operation #. We show that the quantum symmetry groups of the arbitrary quantum graphs are those of the finite families of simple real ones, we discuss the products and the Cayley graphs, including the Weyl-Cayley graphs over <i>M</i><sub><i>n</i></sub>, their twisting relation with the Cayley graphs of <b>Z</b><sub><i>n</i></sub><sup>2</sup>, and the quantum torus over <i>M</i><sub>3</sub>, whose quantum symmetry group is a noncommutative twist of order 72, and we show that any finite quantum group is the quantum symmetry group of a single colored quantum Cayley graph. We then go through graph theory, with walks and homomorphism counts, which depend on the drawing of the source graph on surfaces, the Laplacian as a Lindblad generator and the heat flow, connectivity and bipartiteness, trees and the quantum matrix-tree theorem, spectral bounds and both halves of the Cheeger inequality, colorings and the quantum Hoffman bounds, a quantum Colin de Verdi&egrave;re invariant, a tree with 2 inequivalent drawings that the quantum graphs over <i>M</i><sub>2</sub> do not separate, a quantum Mantel theorem with its equality cases, cliques, random quantum graphs, whose spectra numerically behave as those of the Erd&odblac;s-R&eacute;nyi graphs, and flows, electrical networks and random walks.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Opus 5.5"
+    }
+  ],
+  "keywords": [
+    "quantum graph",
+    "finite quantum space",
+    "quantum permutation group",
+    "quantum automorphism group",
+    "Hadamard product",
+    "graph Laplacian",
+    "spectral graph theory",
+    "planar algebra"
+  ]
+}
