@@ -1,0 +1,17 @@
+=== V with blocks [2]: undirected True, -L Lindblad True, e^(-tL) completely positive True, unital True, psi invariant True, symmetric True, limit = projection onto ker L True, dim ker L = 1
+=== V with blocks [1, 2]: undirected True, -L Lindblad True, e^(-tL) completely positive True, unital True, psi invariant True, symmetric True, limit = projection onto ker L True, dim ker L = 1
+=== V with blocks [1, 1, 2]: undirected True, -L Lindblad True, e^(-tL) completely positive True, unital True, psi invariant True, symmetric True, limit = projection onto ker L True, dim ker L = 1
+=== V with blocks [3]: undirected True, -L Lindblad True, e^(-tL) completely positive True, unital True, psi invariant True, symmetric True, limit = projection onto ker L True, dim ker L = 1
+simplex over blocks [2]: L = N - J True, heat flow formula True
+simplex over blocks [3]: L = N - J True, heat flow formula True
+simplex over blocks [1, 2]: L = N - J True, heat flow formula True
+Choi matrix of J - 1 over M_2 equals n(1 - P) True
+Choi matrix of J - 1 over M_3 equals n(1 - P) True
+quantum square: eigenvectors 1, sx, sz, sy with eigenvalues 0, 2, 2, 4 True, Pauli channel True
+Weyl cycle over M_3: heat flow limit = dephasing True, heat trace from 9.0000 to 3.0000
+Weyl cycle over M_5: heat flow limit = dephasing True, heat trace from 25.0000 to 5.0000
+quantum torus over M_3: Tr(e^(-tL)) = e^(-lambda t) sum c_k t^k / k! True
+classical graph with a negative weight: min entry of e^(-tL) at t = 0.05 is -0.02322
+heat traces of random graphs: Tr(e^(-tL)) = N - t Tr(L) + O(t^2), with Tr(L) = 2E - Tr(d) True; Tr(e^(-tL)) - c decays at rate lambda_+, the smallest positive eigenvalue of L True
+Weyl cycle over M_3: Tr(e^(-tL)) = 3 + 6e^(-3t) True, eigenvalues of L [0.0, 0.0, 0.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0], so lambda_+ = 3 and lambda_2 = 0; for d = 0, L = 0 and the heat trace is constant, equal to N
+classical graph with 2 components: e^(-tL) > 0 inside the components, 0 between them True; a negative loop weight cancels in L True

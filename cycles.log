@@ -1,0 +1,16 @@
+M_2: sum of Ad_W over orthonormal self-adjoint traceless W is simple, undirected, real, loopless, with E = n^2 k/2 and ker L = commutant: True, and Tr L = 2E, rank L = N - c: True
+M_3: sum of Ad_W over orthonormal self-adjoint traceless W is simple, undirected, real, loopless, with E = n^2 k/2 and ker L = commutant: True, and Tr L = 2E, rank L = N - c: True
+M_4: sum of Ad_W over orthonormal self-adjoint traceless W is simple, undirected, real, loopless, with E = n^2 k/2 and ker L = commutant: True, and Tr L = 2E, rank L = N - c: True
+quantum square: simple, undirected, real, loopless True, E = 4.0, |pi_0| = 1, regular of valence 2 True, tau = 4.0000, L spectrum [0. 2. 2. 4.]
+random 2-dimensional S over M_2: W_i^2 = 1 True, Pauli vectors orthonormal True
+M_3 example A = sqrt(3/2) diag(1,-1,0), B = sqrt(3)/2 (e12+e21+e23+e32): simple, undirected, real, loopless True, E = 9.0 = N, connected True, regular False
+M_3: over 2000 random pairs, min distance from A^2 + B^2 to the scalars = 0.4508
+M_4: over 2000 random pairs, min distance from A^2 + B^2 to the scalars = 0.9165
+K_V,W with V blocks [1], W blocks [2]: simple, undirected, real, loopless True, connected True, E = 4 = N_V N_W True, Laplacian spectrum of K_1,4 True, tau = p^(r-1) r^(p-1) True
+K_V,W with V blocks [1], W blocks [3]: simple, undirected, real, loopless True, connected True, E = 9 = N_V N_W True, Laplacian spectrum of K_1,9 True, tau = p^(r-1) r^(p-1) True
+K_V,W with V blocks [2], W blocks [2]: simple, undirected, real, loopless True, connected True, E = 16 = N_V N_W True, Laplacian spectrum of K_4,4 True, tau = p^(r-1) r^(p-1) True
+K_V,W with V blocks [1, 1], W blocks [2]: simple, undirected, real, loopless True, connected True, E = 8 = N_V N_W True, Laplacian spectrum of K_2,4 True, tau = p^(r-1) r^(p-1) True
+K_V,W with V blocks [2], W blocks [1, 2]: simple, undirected, real, loopless True, connected True, E = 20 = N_V N_W True, Laplacian spectrum of K_4,5 True, tau = p^(r-1) r^(p-1) True
+M_2 + M_2 example, K = diag(1,2) between the blocks, sigma_x on the first block: simple, undirected, real, loopless True, positively weighted, E = 6.0, N = 8, connected True, tau = 0.2719
+  exact: Laplacian rational True, tau = 4248/15625 = 0.271872, equal to 4248/15625 True, matching the eigenvalue product True
+Ad_h over M_3, h = sqrt(3/2) diag(1,-1,0): simple, undirected, real, loopless True, E = 4.5, N = 9, |pi_0| = 3, cyclomatic number E - N + |pi_0| = -1.5

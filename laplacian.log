@@ -1,0 +1,7 @@
+=== V with blocks [1, 1, 1]: L self-adjoint and positive True, spectral bounds True, cut(p) = <Lp,p> and easy Cheeger True, diagonal compression with the same lambda_2, and lambda_2/2 <= h_D <= sqrt(2||d(1)|| lambda_2) True
+=== V with blocks [2]: L self-adjoint and positive True, spectral bounds True, cut(p) = <Lp,p> and easy Cheeger True, diagonal compression with the same lambda_2, and lambda_2/2 <= h_D <= sqrt(2||d(1)|| lambda_2) True
+=== V with blocks [3]: L self-adjoint and positive True, spectral bounds True, cut(p) = <Lp,p> and easy Cheeger True, diagonal compression with the same lambda_2, and lambda_2/2 <= h_D <= sqrt(2||d(1)|| lambda_2) True
+=== V with blocks [2, 1]: L self-adjoint and positive True, spectral bounds True, cut(p) = <Lp,p> and easy Cheeger True, diagonal compression with the same lambda_2, and lambda_2/2 <= h_D <= sqrt(2||d(1)|| lambda_2) True
+=== V with blocks [2, 1, 1]: L self-adjoint and positive True, spectral bounds True, cut(p) = <Lp,p> and easy Cheeger True, diagonal compression with the same lambda_2, and lambda_2/2 <= h_D <= sqrt(2||d(1)|| lambda_2) True
+=== V with blocks [2, 2]: L self-adjoint and positive True, spectral bounds True, cut(p) = <Lp,p> and easy Cheeger True, diagonal compression with the same lambda_2, and lambda_2/2 <= h_D <= sqrt(2||d(1)|| lambda_2) True
+=== V with blocks [3, 1]: L self-adjoint and positive True, spectral bounds True, cut(p) = <Lp,p> and easy Cheeger True, diagonal compression with the same lambda_2, and lambda_2/2 <= h_D <= sqrt(2||d(1)|| lambda_2) True

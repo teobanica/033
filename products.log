@@ -1,0 +1,23 @@
+=== V = K_2 points, W = M_2, N = 8
+  product space: multiplication True, trace True, J = J x J True
+  K_2 regular connected True, spectrum [-1.  1.]; simplex regular connected True, spectrum [-1.  3.]
+  ratio condition True, difference condition True
+  direct product: undirected True, P_1 x 1 and 1 x Q_1 spectral True, closure of 1, J, d has dimension 4
+  Cartesian product: undirected True, P_1 x 1 and 1 x Q_1 spectral True, closure of 1, J, d has dimension 4
+=== V = K_2 points, W = M_3, N = 18
+  product space: multiplication True, trace True, J = J x J True
+  K_2 regular connected True, spectrum [-1.  1.]; simplex regular connected True, spectrum [-1.  8.]
+  ratio condition True, difference condition True
+  direct product: undirected True, P_1 x 1 and 1 x Q_1 spectral True, closure of 1, J, d has dimension 4
+  Cartesian product: undirected True, P_1 x 1 and 1 x Q_1 spectral True, closure of 1, J, d has dimension 4
+=== lexicographic C_5 o S over M_2, N = 20: condition True, 1 x Q_1 spectral True, all 1 x Q_i spectral, so 1 x e in End True
+=== lexicographic C_7 o S over M_2, N = 28: condition True, 1 x Q_1 spectral True, all 1 x Q_i spectral, so 1 x e in End True
+=== lexicographic C_5 o S over M_3, N = 45: condition True, 1 x Q_1 spectral True, all 1 x Q_i spectral, so 1 x e in End True
+=== lexicographic C_6 o S over M_2, N = 24: condition False, 1 x Q_1 spectral False, all 1 x Q_i spectral, so 1 x e in End False
+=== C_5 o S over M_2: J-1-d = H x J_W True, (J-1-d)^2 = |W| H^2 x J_W True, diagonal of H^2 {2}, off-diagonal values [0, 1], Hadamard polynomial gives 1 x J_W True
+=== C_6 o S over M_2: J-1-d = H x J_W True, (J-1-d)^2 = |W| H^2 x J_W True, diagonal of H^2 {3}, off-diagonal values [0, 1, 2], Hadamard polynomial gives 1 x J_W True
+=== C_9 o S over M_2: J-1-d = H x J_W True, (J-1-d)^2 = |W| H^2 x J_W True, diagonal of H^2 {6}, off-diagonal values [3, 4, 5], Hadamard polynomial gives 1 x J_W True
+=== C_6 o S over M_3: J-1-d = H x J_W True, (J-1-d)^2 = |W| H^2 x J_W True, diagonal of H^2 {3}, off-diagonal values [0, 1, 2], Hadamard polynomial gives 1 x J_W True
+=== lexicographic product X o K_2, with X = (M_2, (J-1) + 1 o y o (J-1)) simple without loops, not real: X o K_2 simple False, without loops True
+=== 3 copies of S over M_2: 1 x Q_1 spectral True
+=== 2 copies of S over M_3: 1 x Q_1 spectral True

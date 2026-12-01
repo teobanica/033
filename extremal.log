@@ -1,0 +1,17 @@
+psi((A o B)(1)) = Tr(A^t B) with A^t = (A^*)^#, for random A, B over 4 spaces: True
+Tr(d^k) = sum over the words W of |Tr(W)|^2, for k = 2,3,4 and random positively weighted graphs: True
+quantum square: simple True, real undirected True, Tr(d^2) = 2E True, triangle-free True, lambda_max^2 = 4.000 <= E = 4.000, E <= N^2/4 = 4.00
+K_V,V with V blocks [2]: simple True, real undirected True, Tr(d^2) = 2E True, triangle-free True, lambda_max^2 = 16.000 <= E = 16.000, E <= N^2/4 = 16.00
+K_V,V with V blocks [1, 2]: simple True, real undirected True, Tr(d^2) = 2E True, triangle-free True, lambda_max^2 = 25.000 <= E = 25.000, E <= N^2/4 = 25.00
+Ad_sigma_x over M_2: simple True, real undirected True, Tr(d^2) = 2E True, triangle-free True, lambda_max^2 = 1.000 <= E = 2.000, E <= N^2/4 = 4.00
+2 copies of the quantum square, lambda_max of multiplicity 2: simple True, real undirected True, Tr(d^2) = 2E True, triangle-free True, lambda_max^2 = 4.000 <= E = 8.000, E <= N^2/4 = 16.00
+equality cases d(x) = psi(qx)p + psi(px)q, psi(p) = N/2, over M_2, M_4, M_2+M_2, C+C+M_2, M_3+M_3: simple, real, undirected, completely positive, triangle-free, E = N^2/4, spectrum N/2, -N/2, 0, ..., 0: True
+the quantum square is of this form, with p = (1 + sigma_y)/2: True
+random quantum graph, n = 10, p = 0.5: k = 50, top eigenvalue / pN = 1.0071, bulk center = -0.509, bulk std / sqrt(p(1-p)N) = 0.9926, bulk edges / 2sqrt(p(1-p)N) = -0.965, 0.926, normalized moments m3 = 0.029, m4 = 1.988
+random quantum graph, n = 20, p = 0.5: k = 200, top eigenvalue / pN = 1.0025, bulk center = -0.503, bulk std / sqrt(p(1-p)N) = 0.9975, bulk edges / 2sqrt(p(1-p)N) = -1.006, 0.945, normalized moments m3 = -0.007, m4 = 1.988
+random quantum graph, n = 30, p = 0.5: k = 450, top eigenvalue / pN = 1.0011, bulk center = -0.501, bulk std / sqrt(p(1-p)N) = 0.9989, bulk edges / 2sqrt(p(1-p)N) = -1.004, 0.977, normalized moments m3 = -0.004, m4 = 2.002
+random quantum graph, n = 24, p = 0.2: k = 115, top eigenvalue / pN = 1.0051, bulk center = -0.201, bulk std / sqrt(p(1-p)N) = 0.9983, bulk edges / 2sqrt(p(1-p)N) = -0.999, 0.989, normalized moments m3 = -0.004, m4 = 2.012
+random quantum graph, n = 24, p = 0.8: k = 460, top eigenvalue / pN = 0.9988, bulk center = -0.800, bulk std / sqrt(p(1-p)N) = 0.9980, bulk edges / 2sqrt(p(1-p)N) = -1.032, 0.956, normalized moments m3 = -0.001, m4 = 2.009
+M_4, psi = 4 Tr, h = diag(1,1,1,-3)/sqrt3, d = J - 1 - Ad_h: {'simple': True, 'real': True, 'undirected': True, 'without loops': True, 'positively weighted': True, 'connected': True}, d = sum of Ad_W over an orthonormal basis of the 14-dimensional complement of h True, E = 112.000000
+  the cliques are the projections p with php = 0 True, cliques found by rank {1: 50, 2: 0, 3: 0}, signature of h (3,1), so the isotropic subspaces are at most lines; (sqrt3/2,0,0,1/2) gives a clique True, of size psi(p) = 4, so omega = 4
+  uniform density rho = 1/16: psi(rho d(rho)) = 2E/N^2 = 7/8 (numerically 0.875000), > 1 - 1/omega = 3/4; Turan bound (1 - 1/omega) N^2/2 = 96 < E = 112

@@ -1,0 +1,20 @@
+quantum square: s = sigma_y True, d L_s = -L_s d True, p and 1-p independent True, psi(p) = 2
+Weyl-Cayley graphs, n = 2: 27 connected samples, 12 bipartite, conditions equivalent True
+Weyl-Cayley graphs, n = 3: 25 connected samples, 0 bipartite, conditions equivalent True
+Weyl-Cayley graphs, n = 4: 12 connected samples, 7 bipartite, conditions equivalent True
+Weyl-Cayley graphs, n = 6: 9 connected samples, 6 bipartite, conditions equivalent True
+random regular graphs over M_2, W_k anticommuting: connected 10/10, undirected True, bipartite 10, conditions equivalent True
+random regular graphs over M_2, W_k arbitrary: connected 10/10, undirected True, bipartite 0, conditions equivalent True
+random regular graphs over M_4, W_k anticommuting: connected 10/10, undirected True, bipartite 10, conditions equivalent True
+random regular graphs over M_4, W_k arbitrary: connected 10/10, undirected True, bipartite 0, conditions equivalent True
+random regular graphs over M_6, W_k anticommuting: connected 10/10, undirected True, bipartite 10, conditions equivalent True
+random regular graphs over M_6, W_k arbitrary: connected 10/10, undirected True, bipartite 0, conditions equivalent True
+random non-regular graphs over M_2, Kraus operators anticommuting: connected 10/10, undirected True, regular 10, bipartite 10, conditions equivalent True
+  from an eigenvector x of -lambda: d(|x|) = lambda |x| True, |x| invertible True, d(x_+) = lambda x_- True, supports of x_+, x_- independent True
+random non-regular graphs over M_2, Kraus operators arbitrary: connected 10/10, undirected True, regular 0, bipartite 0, conditions equivalent True
+random non-regular graphs over M_4, Kraus operators anticommuting: connected 10/10, undirected True, regular 0, bipartite 10, conditions equivalent True
+  from an eigenvector x of -lambda: d(|x|) = lambda |x| True, |x| invertible True, d(x_+) = lambda x_- True, supports of x_+, x_- independent True
+random non-regular graphs over M_4, Kraus operators arbitrary: connected 10/10, undirected True, regular 0, bipartite 0, conditions equivalent True
+random non-regular graphs over M_6, Kraus operators anticommuting: connected 10/10, undirected True, regular 0, bipartite 10, conditions equivalent True
+  from an eigenvector x of -lambda: d(|x|) = lambda |x| True, |x| invertible True, d(x_+) = lambda x_- True, supports of x_+, x_- independent True
+random non-regular graphs over M_6, Kraus operators arbitrary: connected 10/10, undirected True, regular 0, bipartite 0, conditions equivalent True

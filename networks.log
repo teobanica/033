@@ -1,0 +1,4 @@
+K_4: N = 4, edge coordinates 12, Thomson principle True, Rayleigh monotonicity True, Foster sum = 3.000000, transfer current: tree marginals = resistances True
+quantum square: N = 4, edge coordinates 8, Thomson principle True, Rayleigh monotonicity True, Foster sum = 3.000000, transfer current: tree marginals = resistances True
+random graph over C + M_2: N = 5, edge coordinates 12, Thomson principle True, Rayleigh monotonicity True, Foster sum = 4.000000, transfer current: tree marginals = resistances True
+random graph over M_2 + M_2: N = 8, edge coordinates 12, Thomson principle True, Rayleigh monotonicity True, Foster sum = 7.000000, transfer current: tree marginals = resistances True

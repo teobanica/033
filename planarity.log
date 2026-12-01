@@ -1,0 +1,19 @@
+M_2, dim S = 1: spectrum of 2K_2 True, rotations commuting with d = rotations stabilizing S True (10 of 20 samples stabilizing), E = 2
+M_2, dim S = 2: spectrum of C_4 True, rotations commuting with d = rotations stabilizing S True (10 of 20 samples stabilizing), E = 4
+M_2, dim S = 3: spectrum of K_4 True, rotations commuting with d = rotations stabilizing S True (20 of 20 samples stabilizing), E = 6
+simplex over M_2: J - 1 = Ad_sx + Ad_sy + Ad_sz True
+simplex over blocks [1, 1, 1, 1, 1], M = -J: M self-adjoint and real True, pattern True, M o d = -d True, negative eigenvalues 1, corank 4, strong Arnold hypothesis True
+simplex over blocks [2], M = -J: M self-adjoint and real True, pattern True, M o d = -d True, negative eigenvalues 1, corank 3, strong Arnold hypothesis True
+simplex over blocks [1, 2], M = -J: M self-adjoint and real True, pattern True, M o d = -d True, negative eigenvalues 1, corank 4, strong Arnold hypothesis True
+simplex over blocks [3], M = -J: M self-adjoint and real True, pattern True, M o d = -d True, negative eigenvalues 1, corank 8, strong Arnold hypothesis True
+quantum square, M = -d: M self-adjoint and real True, pattern True, M o d = -d True, negative eigenvalues 1, corank 2, strong Arnold hypothesis True
+quantum square: Schur rank of d = 2, of 1 = 1, of Ad_sy = 1; the matrices -theta_(v,v) have one negative eigenvalue, Schur rank rank(v)^2, and violate (1) for rank(v) = 2, and (2) for rank(v) = 1: True, so mu = 2
+V with blocks [1, 1, 1, 1], F = K_4: number of distinct complex values of hom(F,X), by genus of the drawing: {0: 1, 1: 1}, and up to complex conjugation: {0: 1, 1: 1}
+V with blocks [1, 1, 1, 1], F = K_3,3: number of distinct complex values of hom(F,X), by genus of the drawing: {1: 1, 2: 1}, and up to complex conjugation: {1: 1, 2: 1}
+V with blocks [1, 1, 1, 1], F = K_5: number of distinct complex values of hom(F,X), by genus of the drawing: {1: 1, 2: 1, 3: 1}, and up to complex conjugation: {1: 1, 2: 1, 3: 1}
+V with blocks [2], F = K_4: number of distinct complex values of hom(F,X), by genus of the drawing: {0: 1, 1: 2}, and up to complex conjugation: {0: 1, 1: 2}
+  drawings of K_4 up to relabeling: {0: 1, 1: 2}, and up to relabeling and reflection: {0: 1, 1: 2}
+V with blocks [2], F = K_3,3: number of distinct complex values of hom(F,X), by genus of the drawing: {1: 2, 2: 1}, and up to complex conjugation: {1: 2, 2: 1}
+  drawings of K_3,3 up to relabeling: {1: 2, 2: 1}, and up to relabeling and reflection: {1: 2, 2: 1}
+V with blocks [2], F = K_5: number of distinct complex values of hom(F,X), by genus of the drawing: {1: 9, 2: 45, 3: 24}, and up to complex conjugation: {1: 6, 2: 31, 3: 13}
+  drawings of K_5 up to relabeling: {1: 9, 2: 45, 3: 24}, and up to relabeling and reflection: {1: 6, 2: 31, 3: 13}

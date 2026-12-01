@@ -1,0 +1,5 @@
+complete graph K_4: N = 4, edge coordinates 12, undirected True, L = B*B True, connected True, tau = 16.000000, diagonal cofactors True, Cauchy-Binet True, quantum spanning trees 128, weights in [0.125, 0.125]
+quantum square: N = 4, edge coordinates 8, undirected True, L = B*B True, connected True, tau = 4.000000, diagonal cofactors True, Cauchy-Binet True, quantum spanning trees 10, weights in [0.25, 1]
+quantum star over C + M_2: N = 5, edge coordinates 8, undirected True, L = B*B True, connected True, tau = 1.000000, diagonal cofactors True, Cauchy-Binet True, quantum spanning trees 16, weights in [0.0625, 0.0625]
+random graph over C + M_2: N = 5, edge coordinates 12, undirected True, L = B*B True, connected True, tau = 1640.506716, diagonal cofactors True, Cauchy-Binet True, quantum spanning trees 338, weights in [0.1372, 23.49]
+connected graph over M_2 + M_2 from section 7: N = 8, edge coordinates 12, undirected True, L = B*B True, connected True, tau = 0.271872, diagonal cofactors True, Cauchy-Binet True, quantum spanning trees 72, weights in [0.00144, 0.00576]

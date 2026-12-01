@@ -1,0 +1,219 @@
+=== section 1: finite quantum spaces with N <= 10 points
+  N = 1: 1 spaces: C
+  N = 2: 1 spaces: C^2
+  N = 3: 1 spaces: C^3
+  N = 4: 2 spaces: M_2, C^4
+  N = 5: 2 spaces: C + M_2, C^5
+  N = 6: 2 spaces: C^2 + M_2, C^6
+  N = 7: 2 spaces: C^3 + M_2, C^7
+  N = 8: 3 spaces: M_2 + M_2, C^4 + M_2, C^8
+  N = 9: 4 spaces: M_3, C + M_2 + M_2, C^5 + M_2, C^9
+  N = 10: 4 spaces: C + M_3, C^2 + M_2 + M_2, C^6 + M_2, C^10
+--- operations on quantum spaces: V = M_2, W = C + C
+  V u W has blocks [2, 1, 1], with |V u W| = 6, and V x W has blocks [2, 2], with |V x W| = 8 = 4 x 2
+  canonical trace on C + M_2: psi(1) = 5, and mu mu^* = 1: True
+--- canonical trace on C + M_2 + M_3: psi(1_r) = n_r^2 on each block
+  psi of the block units: 1, 4, 9, total 14
+=== section 2: the simplex J - 1 over M_3, in the basis e_11, e_12, e_13, e_21, ...
+  real: True, values taken: [-1.0, 0.0, 2.0, 3.0]
+  row sums: [8, -1, -1, -1, 8, -1, -1, -1, 8], 8 at the diagonal points and -1 elsewhere; degree (J-1)(1) = 8 * 1: True
+     2   0   0   0   3   0   0   0   3
+     0  -1   0   0   0   0   0   0   0
+     0   0  -1   0   0   0   0   0   0
+     0   0   0  -1   0   0   0   0   0
+     3   0   0   0   2   0   0   0   3
+     0   0   0   0   0  -1   0   0   0
+     0   0   0   0   0   0  -1   0   0
+     0   0   0   0   0   0   0  -1   0
+     3   0   0   0   3   0   0   0   2
+=== section 3: Catalan and Fuss-Catalan numbers, by counting noncrossing partitions
+  k = 1..5, Fix, S_V^+ (noncrossing partitions of k points): [1, 2, 5, 14, 42]
+  k = 1..5, Fix, G^+(X_W) (pairs sigma <= pi of noncrossing partitions): [1, 3, 12, 55, 273]
+  k = 1..5, End, S_V^+ (noncrossing partitions of 2k points): [2, 14, 132, 1430, 16796]
+  k = 1..5, End, G^+(X_W) (pairs sigma <= pi, 2k points): [3, 55, 1428, 43263, 1430715]
+  agreement with C_k, binom(3k,k)/(2k+1), C_2k, binom(6k,2k)/(4k+1): True
+--- the fibration with 3 fibers of size 3, and the diagonal inclusion C^3 in M_3
+  d_W = 1_3 x J_3: 3 triangles with loops, spectrum [[0.0, 6], [3.0, 3]]
+  E_W for C^3 in M_3 is the projection onto the diagonal: idempotent True, E_W o E_W = E_W/3: True, so d_W = 3E_W has loops 3 on the e_aa
+--- S_{M_2}^+ = SO_3: conjugation by a unitary rotates the Pauli vector, and fixes 1
+  rotation matrix in SO_3: True, fixes sigma_x: True
+--- colors: K_4 with a perfect matching colored a, and the 4-cycle colored b
+  d = 1 p_1 + 2 p_2, with p_1 = 2K_2 and p_2 = C_4: True, p_1 o p_2 = 0: True
+=== section 4: Weyl matrices U_g = U^g1 Lambda^g2 for n = 3, nonzero entries (row, col, phase exponent)
+  g = (0, 0): [(0, 0, 0), (1, 1, 0), (2, 2, 0)]
+  g = (0, 1): [(0, 0, 0), (1, 1, 1), (2, 2, 2)]
+  g = (0, 2): [(0, 0, 0), (1, 1, 2), (2, 2, 1)]
+  g = (1, 0): [(0, 2, 0), (1, 0, 0), (2, 1, 0)]
+  g = (1, 1): [(0, 2, 2), (1, 0, 0), (2, 1, 1)]
+  g = (1, 2): [(0, 2, 1), (1, 0, 0), (2, 1, 2)]
+  g = (2, 0): [(0, 1, 0), (1, 2, 0), (2, 0, 0)]
+  g = (2, 1): [(0, 1, 1), (1, 2, 2), (2, 0, 0)]
+  g = (2, 2): [(0, 1, 2), (1, 2, 1), (2, 0, 0)]
+  eigenvalue landscape F(h1,h2) over Z_7^2, quantum torus, rows h1, columns h2:
+     4.000   3.247   1.555   0.198   0.198   1.555   3.247
+     3.247   2.494   0.802  -0.555  -0.555   0.802   2.494
+     1.555   0.802  -0.890  -2.247  -2.247  -0.890   0.802
+     0.198  -0.555  -2.247  -3.604  -3.604  -2.247  -0.555
+     0.198  -0.555  -2.247  -3.604  -3.604  -2.247  -0.555
+     1.555   0.802  -0.890  -2.247  -2.247  -0.890   0.802
+     3.247   2.494   0.802  -0.555  -0.555   0.802   2.494
+  number of distinct eigenvalues: 10, symmetric under h1 <-> h2: True
+  eigenvalue landscape F(h1,h2) over Z_7^2, rigid S, rows h1, columns h2:
+     8.000   4.802   1.753   3.445   3.445   1.753   4.802
+     4.049   3.296  -1.445  -1.445   1.000  -0.088   0.247
+    -0.692   1.000  -3.137  -5.851  -2.802  -1.445  -2.802
+    -0.357   1.939   0.247  -4.159  -2.802   1.000   0.247
+    -0.357   0.247   1.000  -2.802  -4.159   0.247   1.939
+    -0.692  -2.802  -1.445  -2.802  -5.851  -3.137   1.000
+     4.049   0.247  -0.088   1.000  -1.445  -1.445   3.296
+  number of distinct eigenvalues: 17, symmetric under h1 <-> h2: False
+--- the quantum torus over M_3 in the multimatrix basis
+  d(e_ab) = e_(a+1,b+1) + e_(a-1,b-1) + 2cos(2pi(a-b)/3) e_ab: True, so loops 2 on the diagonal, -1 elsewhere
+  spectrum: [[-2.0, 4], [1.0, 4], [4.0, 1]], the spectrum of the rook's graph K_3 [] K_3
+  rook's graph spectrum: [[-2.0, 4], [1.0, 4], [4.0, 1]]
+--- the Weyl cycle over M_4 in the multimatrix basis
+  d(e_ab) = e_(a+1,b+1) + e_(a-1,b-1): True, so 4 cycles, indexed by b - a modulo 4
+--- K_2 x K_4 is the cube Q_3, and K_2 [] K_4 is the prism over K_4
+  K_2 x K_4 isomorphic to the cube: True, spectrum [[-3.0, 1], [-1.0, 3], [1.0, 3], [3.0, 1]]; K_2 [] K_4: 16 edges, spectrum [[-2.0, 3], [0.0, 3], [2.0, 1], [4.0, 1]]
+--- C_5 o K_2, and the complement of 3K_3, which is K_{3,3,3}
+  C_5 o K_2: 25 edges, regular of valence 5
+  K_333: spectrum [[-3.0, 2], [0.0, 6], [6.0, 1]], the same as J - 3E over M_3
+--- the 2-cocycle theta(g,h) = omega^(g_2 h_1) on Z_3^2, with U_g U_h = theta(g,h) U_(g+h)
+  verified: True; exponents g_2 h_1 mod 3, rows g, columns h, in the order [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)]:
+   0 0 0 0 0 0 0 0 0
+   0 0 0 1 1 1 2 2 2
+   0 0 0 2 2 2 1 1 1
+   0 0 0 0 0 0 0 0 0
+   0 0 0 1 1 1 2 2 2
+   0 0 0 2 2 2 1 1 1
+   0 0 0 0 0 0 0 0 0
+   0 0 0 1 1 1 2 2 2
+   0 0 0 2 2 2 1 1 1
+--- Ad_U_(1,1) on M_3: e_ab -> omega^(a-b) e_(a+1,b+1)
+  verified: True
+--- the complement of C_6, which is the prism K_3 [] K_2, and the colored Cayley graph of Z_2^2
+  complement of C_6 = 2 triangles 135, 246 and 3 diameters: True, rows distinct True, row sums [3], H^2 diagonal [3], off-diagonal [0, 1, 2]
+  K_4 with matchings 0a,bc colored 1, 0b,ac colored 2, 0c,ab colored 3: eigenvalues [-4, -2, 0, 6]
+=== section 5: closed walks c_k = Tr(d^k) of the simple quantum graphs over M_2
+  empty: spectrum [[0.0, 4]], c_1..c_6 = [0, 0, 0, 0, 0, 0]
+  Ad_sx: spectrum [[-1.0, 2], [1.0, 2]], c_1..c_6 = [0, 4, 0, 4, 0, 4]
+  quantum square: spectrum [[-2.0, 1], [0.0, 2], [2.0, 1]], c_1..c_6 = [0, 8, 0, 32, 0, 128]
+  simplex: spectrum [[-1.0, 3], [3.0, 1]], c_1..c_6 = [0, 12, 24, 84, 240, 732]
+--- K_4, with its center 0, drawn in the plane, and with the cyclic order at the center reversed
+  V with blocks [1, 1, 1, 1]: genus 0 value 2.3100796e+10, genus 1 value 2.3100796e+10, equal True
+  V with blocks [2]: genus 0 value 4772614148, genus 1 value 5340097826, equal False
+  V with blocks [1, 2]: genus 0 value 1647538975, genus 1 value 1649696720, equal False
+--- distances in the cube from a vertex, and the spectra of C_6 and C_5
+  layers at distance 0,1,2,3: [1, 3, 3, 1]
+  C_6: [[-2.0, 1], [-1.0, 2], [1.0, 2], [2.0, 1]], symmetric; C_5: [[-1.618, 2], [0.618, 2], [2.0, 1]], not symmetric
+--- the star K_1,3: eigenvector x of -sqrt 3, and |x|
+  d x = -sqrt3 x True, d|x| = sqrt3 |x| True, x_+ on the center, x_- on the leaves, d x_+ = sqrt3 x_- True
+--- walks of length 2 in the square C_4, from vertex 1 to the opposite vertex 3
+  (d^2)_13 = 2, (d^2)_11 = 2
+=== section 6: heat traces Tr(exp(-tL)), at t = 0, 0.1, ..., 1.5
+  simplex over M_2: Laplacian spectrum [[0.0, 1], [4.0, 3]]
+    (0.0,4.000) (0.1,3.011) (0.2,2.348) (0.3,1.904) (0.4,1.606) (0.5,1.406) (0.6,1.272) (0.7,1.182) (0.8,1.122) (0.9,1.082) (1.0,1.055) (1.1,1.037) (1.2,1.025) (1.3,1.017) (1.4,1.011) (1.5,1.007)
+  quantum square: Laplacian spectrum [[0.0, 1], [2.0, 2], [4.0, 1]]
+    (0.0,4.000) (0.1,3.308) (0.2,2.790) (0.3,2.399) (0.4,2.101) (0.5,1.871) (0.6,1.693) (0.7,1.554) (0.8,1.445) (0.9,1.358) (1.0,1.289) (1.1,1.234) (1.2,1.190) (1.3,1.154) (1.4,1.125) (1.5,1.102)
+  Weyl cycle over M_3: Laplacian spectrum [[0.0, 3], [3.0, 6]]
+    (0.0,9.000) (0.1,7.445) (0.2,6.293) (0.3,5.439) (0.4,4.807) (0.5,4.339) (0.6,3.992) (0.7,3.735) (0.8,3.544) (0.9,3.403) (1.0,3.299) (1.1,3.221) (1.2,3.164) (1.3,3.121) (1.4,3.090) (1.5,3.067)
+--- 3 heat flows on M_2, acting on the Pauli matrices, at t = 0.25
+  simplex (depolarizing): Bloch axes x, y, z scaled by [0.3679, 0.3679, 0.3679]
+  quantum square: Bloch axes x, y, z scaled by [0.6065, 0.3679, 0.6065]
+  Ad_sigma_x (dephasing): Bloch axes x, y, z scaled by [1.0, 0.6065, 0.6065]
+--- the Laplacian of a bump on the path Z: f_i = exp(-i^2/4), (Lf)_i = 2f_i - f_(i-1) - f_(i+1), i = -4..4
+  f:  0.018 0.105 0.368 0.779 1.000 0.779 0.368 0.105 0.018
+  Lf: -0.071 -0.175 -0.148 0.190 0.442 0.190 -0.148 -0.175 -0.071
+--- classical Laplacian spectra: K_N, C_N, the hypercube, the path P_7, and the heat kernel on Z
+  C_7: heat kernel via Fourier True, return probabilities decreasing to 1/7 True
+  K_6: 0, 6^5 True; C_7: 2 - 2cos(2pi k/7) True; Q_4: 2k with multiplicity binom(4,k) True; P_7: 2 - 2cos(pi k/7) True, lambda_2 = 0.1981; Z: (e^-tL)_0k = e^-2t I_k(2t) True, variance/t = [2.0, 2.0]
+--- heat flow on the path P_7, starting from a unit mass at the middle vertex
+  t = 0: 0.000 0.000 0.000 1.000 0.000 0.000 0.000, total mass 1.000
+  t = 0.5: 0.009 0.050 0.208 0.466 0.208 0.050 0.009, total mass 1.000
+  t = 2: 0.087 0.127 0.182 0.209 0.182 0.127 0.087, total mass 1.000
+  t = 8: 0.142 0.143 0.143 0.144 0.143 0.143 0.142, total mass 1.000
+--- a negative weight: d_12 = d_23 = 1, d_13 = -1/5, entries of exp(-tL) at t = 0, 0.1, ..., 2
+  entry (1,3): 0.0000 -0.0141 -0.0187 -0.0165 -0.0098 0.0001 0.0120 0.0252 0.0391 0.0532 0.0672 0.0811 0.0945 0.1075 0.1200 0.1319 0.1433 0.1541 0.1643 0.1740 0.1831
+  entry (1,2): 0.0000 0.0864 0.1504 0.1978 0.2329 0.2590 0.2782 0.2925 0.3031 0.3109 0.3167 0.3210 0.3242 0.3266 0.3283 0.3296 0.3306 0.3313 0.3318 0.3322 0.3325
+--- the Choi matrix of the quantum square, C = sum_ab e_ab x d(e_ab)
+  real entries, rows:  1  0  0 -1 |  0  1  1  0 |  0  1  1  0 | -1  0  0  1
+  eigenvalues [[0.0, 2], [2.0, 2]], so C >= 0, of rank 2 = number of Kraus operators
+--- a weighted triangle, d_12 = 1, d_13 = 2, d_23 = 3: the generator -L of the continuous time random walk
+  -L rows: -3  1  2 |  1 -4  3 |  2  3 -5, row sums [0. 0. 0.]
+=== section 7: N, E, c, beta_1 = E - N + c, tau
+  quantum square: N = 4, E = 4, c = 1, beta_1 = 1, tau = 4.0
+  simplex over M_2: N = 4, E = 6, c = 1, beta_1 = 3, tau = 16.0
+  quantum star K_1,M_2: N = 5, E = 4, c = 1, beta_1 = 0, tau = 1.0
+  K_M2,M2: N = 8, E = 16, c = 1, beta_1 = 9, tau = 4096.0
+  Weyl cycle over M_3: N = 9, E = 9, c = 3, beta_1 = 3, tau = None
+  quantum torus over M_3: N = 9, E = 18, c = 1, beta_1 = 10, tau = 11664.0
+  rook's graph K_3 [] K_3: N = 9, E = 18, c = 1, beta_1 = 10, tau = 11664.0
+--- the quantum star K_{1,M_2}: d(x,y) = (psi_W(y), psi_V(x) 1), in the basis f, e_11, e_12, e_21, e_22
+  matrix rows: 0 2 0 0 2 | 1 0 0 0 0 | 0 0 0 0 0 | 0 0 0 0 0 | 1 0 0 0 0
+  undirected (adjoint w.r.t. psi): True, Laplacian spectrum of K_1,4: [[0.0, 1], [1.0, 3], [5.0, 1]]
+=== section 8: spectra
+  quantum square: [[-2.0, 1], [0.0, 2], [2.0, 1]]
+  simplex over M_2: [[-1.0, 3], [3.0, 1]]
+  Weyl cycle over M_3: [[-1.0, 6], [2.0, 3]]
+  quantum torus over M_3: [[-2.0, 4], [1.0, 4], [4.0, 1]]
+  J - 3E over M_3: [[-3.0, 2], [0.0, 6], [6.0, 1]]
+  simplex over M_3: [[-1.0, 8], [8.0, 1]]
+--- Cayley formula tau(K_V) = N^(N-2)
+  V blocks [1, 1, 1]: N = 3, tau = 3, N^(N-2) = 3, equal: True
+  V blocks [2]: N = 4, tau = 16, N^(N-2) = 16, equal: True
+  V blocks [1, 2]: N = 5, tau = 125, N^(N-2) = 125, equal: True
+  V blocks [2, 2]: N = 8, tau = 262144, N^(N-2) = 262144, equal: True
+  V blocks [3]: N = 9, tau = 4.78297e+06, N^(N-2) = 4782969, equal: True
+--- Cheeger: 2 triangles joined by an edge, p = one triangle
+  Laplacian spectrum [0.0, 0.4384, 3.0, 3.0, 3.0, 4.5616], h(X) = 0.3333 at (0, 1, 2), lambda_2 = 0.4384 <= 2h = 0.6667: True
+--- spanning trees of C_4 and of K_4, by brute force
+  C_4: 4 spanning trees, K_4: 16 spanning trees, = 4^2
+  the spanning trees of K_4, as edge lists: 01.02.03. 01.02.13. 01.02.23. 01.03.12. 01.03.23. 01.12.13. 01.12.23. 01.13.23. 02.03.12. 02.03.13. 02.12.13. 02.12.23. 02.13.23. 03.12.13. 03.12.23. 03.13.23.
+--- the star K_1,3: average degree <= lambda_max <= maximal degree
+  average degree 1.5, lambda_max = 1.7321 = sqrt 3, maximal degree 3
+--- the oriented incidence matrix of C_4, with edges 12, 23, 34, 41, and L = B^t B
+  B rows:  1 -1  0  0 |  0  1 -1  0 |  0  0  1 -1 | -1  0  0  1
+  B^t B = L: True
+=== section 9: Hoffman bounds 1 - k/lmin and -N lmin/(k - lmin)
+  quantum square: k = 2, lambda_min = -2, chi >= 2, alpha <= 2
+  J - 3E over M_3: k = 6, lambda_min = -3, chi >= 3, alpha <= 3
+  quantum torus over M_3: k = 4, lambda_min = -2, chi >= 3, alpha <= 3
+  simplex over M_2: k = 3, lambda_min = -1, chi >= 4, alpha <= 1
+  simplex over M_3: k = 8, lambda_min = -1, chi >= 9, alpha <= 1
+--- Hoffman, interlacing: the square C_4 with its coloring {1,3}, {2,4}, and the compressed matrix C = S^* d S
+  C = [[0.0, 2.0], [2.0, 0.0]], eigenvalues [[-2.0, 1], [2.0, 1]], interlacing those of C_4, [[-2.0, 1], [0.0, 2], [2.0, 1]]
+--- the quantum torus over M_3: U and Lambda permute the eigenspaces of W = U Lambda
+  eigenvalues of W distinct True, U multiplies them by omega True, Lambda by omega^-1 True
+=== section 10: the simple quantum graphs over M_2, by number of quantum edges m
+  m = 0, empty: simple True, E = 0, spectrum [[0.0, 4]]
+  m = 1, Ad_sx: simple True, E = 2, spectrum [[-1.0, 2], [1.0, 2]]
+  m = 2, quantum square: simple True, E = 4, spectrum [[-2.0, 1], [0.0, 2], [2.0, 1]]
+  m = 3, simplex: simple True, E = 6, spectrum [[-1.0, 3], [3.0, 1]]
+=== section 11: eigenvalue histogram of the random quantum graph X(30,1/2)
+  N = 900, k = 450, top eigenvalue 450.51, pN = 450, bulk rescaled by (x + p)/sqrt(p(1-p)N)
+  histogram (left edge, density): (-2.2,0.000) (-2.0,0.089) (-1.8,0.161) (-1.6,0.211) (-1.4,0.250) (-1.2,0.261) (-1.0,0.295) (-0.8,0.295) (-0.6,0.306) (-0.4,0.317) (-0.2,0.323) (0.0,0.317) (0.2,0.306) (0.4,0.311) (0.6,0.295) (0.8,0.284) (1.0,0.273) (1.2,0.239) (1.4,0.211) (1.6,0.156) (1.8,0.100) (2.0,0.000)
+  semicircle: (-2.0,0.000) (-1.9,0.099) (-1.8,0.139) (-1.7,0.168) (-1.6,0.191) (-1.5,0.211) (-1.4,0.227) (-1.3,0.242) (-1.2,0.255) (-1.1,0.266) (-1.0,0.276) (-0.9,0.284) (-0.8,0.292) (-0.7,0.298) (-0.6,0.304) (-0.5,0.308) (-0.4,0.312) (-0.3,0.315) (-0.2,0.317) (-0.1,0.318) (0.0,0.318) (0.1,0.318) (0.2,0.317) (0.3,0.315) (0.4,0.312) (0.5,0.308) (0.6,0.304) (0.7,0.298) (0.8,0.292) (0.9,0.284) (1.0,0.276) (1.1,0.266) (1.2,0.255) (1.3,0.242) (1.4,0.227) (1.5,0.211) (1.6,0.191) (1.7,0.168) (1.8,0.139) (1.9,0.099) (2.0,0.000)
+--- triangles: K_4 has 4 triangles and c_3 = 24 = 6 x 4; the octahedron K_222 is K_4-free with 12 edges
+  triangles of K_4: 4, Tr(d^3) = 24
+  K_222: 12 edges = (1 - 1/3) 6^2 / 2, K_4-free: True
+=== section 12: the square a,b,c,d with the diagonal ac, unit conductances, unit current from a to c
+  effective resistance R_ac = 0.5000
+  current on ab: 0.2500, effective resistance R_ab = 0.6250
+  current on bc: 0.2500, effective resistance R_bc = 0.6250
+  current on cd: -0.2500, effective resistance R_cd = 0.6250
+  current on da: -0.2500, effective resistance R_da = 0.6250
+  current on ac: 0.5000, effective resistance R_ac = 0.5000
+  Foster: sum of the effective resistances over the edges = 3.0000 = N - 1
+--- quantum random walks P(x) = d(1)^(-1/2) d(x) d(1)^(-1/2), distance ||P^m(x) - psi(x)1/N|| for a fixed x
+  simplex over M_2: valence 3, eigenvalues of P [[-0.3333, 3], [1.0, 1]], distances m = 0..8: 1.23e+00 4.11e-01 1.37e-01 4.57e-02 1.52e-02 5.07e-03 1.69e-03 5.64e-04 1.88e-04
+  quantum torus over M_3: valence 4, eigenvalues of P [[-0.5, 4], [0.25, 4], [1.0, 1]], distances m = 0..8: 1.96e+00 7.66e-01 3.51e-01 1.71e-01 8.50e-02 4.24e-02 2.12e-02 1.06e-02 5.30e-03
+  J - 3E over M_3: valence 6, eigenvalues of P [[-0.5, 2], [0.0, 6], [1.0, 1]], distances m = 0..8: 1.96e+00 6.16e-01 3.08e-01 1.54e-01 7.71e-02 3.85e-02 1.93e-02 9.63e-03 4.82e-03
+  simplex over M_3: valence 8, eigenvalues of P [[-0.125, 8], [1.0, 1]], distances m = 0..8: 1.96e+00 2.46e-01 3.07e-02 3.84e-03 4.80e-04 6.00e-05 7.49e-06 9.37e-07 1.17e-07
+--- C_4 with unit conductances: effective resistance of an edge = probability that it lies in a random spanning tree
+  R_e = 0.7500, P(e in T) = 0.7500, Foster sum 4 R_e = 3.0000 = N - 1
+--- max-flow min-cut on s, a, b, t with capacities sa 3, sb 2, ab 1, at 2, bt 3
+  cuts [(5, ['s']), (5, ['a', 's']), (6, ['b', 's']), (5, ['a', 'b', 's'])], min cut 5; flow sa 3, sb 2, ab 1, at 2, bt 3: feasible True, value 5
+--- stationary distribution of the random walk on a triangle with a pendant vertex, proportional to the degrees
+  degrees [2, 2, 3, 1], pi = [0.25, 0.25, 0.375, 0.125], stationary: True
+--- Thomson: unit flow from a to c in the square with diagonal ac, energies
+  current flow energy 0.5000 = R_ac, diagonal flow energy 1.0000

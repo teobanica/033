@@ -1,0 +1,48 @@
+=== V with blocks [1, 1, 1], N = 3
+  eta^* = psi, adjoint of eta : True
+  snake (cap x 1)(1 x cup) = 1 : True, (1 x cap)(cup x 1) = 1 : True
+  mu mu^* = 1 : True
+  J = eta eta^* : True, J^2 = NJ : True
+  e = J/N is a projection : True, rank 1, e(1) = 1 : True
+  rotation identities and Hadamard = mu(A x B)mu^*, on random A, B : True
+  span(1,J) stable under the 4 operations : True, 1.1 = 1 True, J.A = A True
+=== V with blocks [2], N = 4
+  eta^* = psi, adjoint of eta : True
+  snake (cap x 1)(1 x cup) = 1 : True, (1 x cap)(cup x 1) = 1 : True
+  mu mu^* = 1 : True
+  J = eta eta^* : True, J^2 = NJ : True
+  e = J/N is a projection : True, rank 1, e(1) = 1 : True
+  rotation identities and Hadamard = mu(A x B)mu^*, on random A, B : True
+  span(1,J) stable under the 4 operations : True, 1.1 = 1 True, J.A = A True
+=== V with blocks [1, 2], N = 5
+  eta^* = psi, adjoint of eta : True
+  snake (cap x 1)(1 x cup) = 1 : True, (1 x cap)(cup x 1) = 1 : True
+  mu mu^* = 1 : True
+  J = eta eta^* : True, J^2 = NJ : True
+  e = J/N is a projection : True, rank 1, e(1) = 1 : True
+  rotation identities and Hadamard = mu(A x B)mu^*, on random A, B : True
+  span(1,J) stable under the 4 operations : True, 1.1 = 1 True, J.A = A True
+=== V with blocks [3], N = 9
+  eta^* = psi, adjoint of eta : True
+  snake (cap x 1)(1 x cup) = 1 : True, (1 x cap)(cup x 1) = 1 : True
+  mu mu^* = 1 : True
+  J = eta eta^* : True, J^2 = NJ : True
+  e = J/N is a projection : True, rank 1, e(1) = 1 : True
+  rotation identities and Hadamard = mu(A x B)mu^*, on random A, B : True
+  span(1,J) stable under the 4 operations : True, 1.1 = 1 True, J.A = A True
+=== V with blocks [2, 2], N = 8
+  eta^* = psi, adjoint of eta : True
+  snake (cap x 1)(1 x cup) = 1 : True, (1 x cap)(cup x 1) = 1 : True
+  mu mu^* = 1 : True
+  J = eta eta^* : True, J^2 = NJ : True
+  e = J/N is a projection : True, rank 1, e(1) = 1 : True
+  rotation identities and Hadamard = mu(A x B)mu^*, on random A, B : True
+  span(1,J) stable under the 4 operations : True, 1.1 = 1 True, J.A = A True
+=== V with blocks [1, 1, 3], N = 11
+  eta^* = psi, adjoint of eta : True
+  snake (cap x 1)(1 x cup) = 1 : True, (1 x cap)(cup x 1) = 1 : True
+  mu mu^* = 1 : True
+  J = eta eta^* : True, J^2 = NJ : True
+  e = J/N is a projection : True, rank 1, e(1) = 1 : True
+  rotation identities and Hadamard = mu(A x B)mu^*, on random A, B : True
+  span(1,J) stable under the 4 operations : True, 1.1 = 1 True, J.A = A True

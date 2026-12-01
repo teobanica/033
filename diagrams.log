@@ -1,0 +1,73 @@
+=== V with blocks [1, 1, 1]: undirected and real True
+  k = 1: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  k = 2: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  k = 3: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  k = 4: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  k = 5: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  bowtie: number of distinct complex values of hom(F,X), by genus of the drawing: {0: 1, 1: 1}, drawings up to relabeling {0: 1, 1: 1}
+  bowtie: values up to complex conjugation {0: 1, 1: 1}, drawings up to relabeling and reflection {0: 1, 1: 1}
+  bowtie: reversing all the cyclic orders conjugates hom(F,X): True
+  K4: number of distinct complex values of hom(F,X), by genus of the drawing: {0: 1, 1: 1}, drawings up to relabeling {0: 1, 1: 2}
+  K4: values up to complex conjugation {0: 1, 1: 1}, drawings up to relabeling and reflection {0: 1, 1: 2}
+  K4: reversing all the cyclic orders conjugates hom(F,X): True
+  prism: number of distinct complex values of hom(F,X), by genus of the drawing: {0: 1, 1: 1, 2: 1}, drawings up to relabeling {0: 1, 1: 5, 2: 3}
+  prism: values up to complex conjugation {0: 1, 1: 1, 2: 1}, drawings up to relabeling and reflection {0: 1, 1: 5, 2: 2}
+  prism: reversing all the cyclic orders conjugates hom(F,X): True
+  tree: number of distinct complex values of hom(F,X), by genus of the drawing: {0: 1}, drawings up to relabeling {0: 2}
+  tree: values up to complex conjugation {0: 1}, drawings up to relabeling and reflection {0: 2}
+  tree: reversing all the cyclic orders conjugates hom(F,X): True
+=== V with blocks [2]: undirected and real True
+  k = 1: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  k = 2: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  k = 3: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  k = 4: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  k = 5: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  bowtie: number of distinct complex values of hom(F,X), by genus of the drawing: {0: 1, 1: 1}, drawings up to relabeling {0: 1, 1: 1}
+  bowtie: values up to complex conjugation {0: 1, 1: 1}, drawings up to relabeling and reflection {0: 1, 1: 1}
+  bowtie: reversing all the cyclic orders conjugates hom(F,X): True
+  K4: number of distinct complex values of hom(F,X), by genus of the drawing: {0: 1, 1: 2}, drawings up to relabeling {0: 1, 1: 2}
+  K4: values up to complex conjugation {0: 1, 1: 2}, drawings up to relabeling and reflection {0: 1, 1: 2}
+  K4: reversing all the cyclic orders conjugates hom(F,X): True
+  prism: number of distinct complex values of hom(F,X), by genus of the drawing: {0: 1, 1: 5, 2: 2}, drawings up to relabeling {0: 1, 1: 5, 2: 3}
+  prism: values up to complex conjugation {0: 1, 1: 5, 2: 2}, drawings up to relabeling and reflection {0: 1, 1: 5, 2: 2}
+  prism: reversing all the cyclic orders conjugates hom(F,X): True
+  tree: number of distinct complex values of hom(F,X), by genus of the drawing: {0: 2}, drawings up to relabeling {0: 2}
+  tree: values up to complex conjugation {0: 2}, drawings up to relabeling and reflection {0: 2}
+  tree: reversing all the cyclic orders conjugates hom(F,X): True
+=== V with blocks [1, 2]: undirected and real True
+  k = 1: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  k = 2: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  k = 3: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  k = 4: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  k = 5: w_k = hom(P_k+1,X) True, c_k = hom(C_k,X) True
+  bowtie: number of distinct complex values of hom(F,X), by genus of the drawing: {0: 1, 1: 1}, drawings up to relabeling {0: 1, 1: 1}
+  bowtie: values up to complex conjugation {0: 1, 1: 1}, drawings up to relabeling and reflection {0: 1, 1: 1}
+  bowtie: reversing all the cyclic orders conjugates hom(F,X): True
+  K4: number of distinct complex values of hom(F,X), by genus of the drawing: {0: 1, 1: 2}, drawings up to relabeling {0: 1, 1: 2}
+  K4: values up to complex conjugation {0: 1, 1: 2}, drawings up to relabeling and reflection {0: 1, 1: 2}
+  K4: reversing all the cyclic orders conjugates hom(F,X): True
+  prism: number of distinct complex values of hom(F,X), by genus of the drawing: {0: 1, 1: 5, 2: 2}, drawings up to relabeling {0: 1, 1: 5, 2: 3}
+  prism: values up to complex conjugation {0: 1, 1: 5, 2: 2}, drawings up to relabeling and reflection {0: 1, 1: 5, 2: 2}
+  prism: reversing all the cyclic orders conjugates hom(F,X): True
+  tree: number of distinct complex values of hom(F,X), by genus of the drawing: {0: 2}, drawings up to relabeling {0: 2}
+  tree: values up to complex conjugation {0: 2}, drawings up to relabeling and reflection {0: 2}
+  tree: reversing all the cyclic orders conjugates hom(F,X): True
+=== isolated vertex: hom = psi(1) = N True
+=== tree with pendant paths 1, 1, 2, 2, over M_2, d(x) = pxp + 2qxq: psi(a^2 b^2) = 525, psi(abab) = 1049/2, difference 1/2, [a,b] = [['0', '1/2'], ['-1/2', '0']]
+  spider with 12 arms, cyclic orders 121221122121 and 212112211212: values 288826125/8 and 288826125/8, equal True
+  contractions of the 2 plane drawings: 525.000000, 524.500000, matching True
+=== tree with pendant paths 1, 1, 2, 2, over M_3, d = Ad_A + Ad_B: psi(a^2 b^2) = 1314387/512, psi(abab) = 2626587/1024, difference 2187/1024, [a,b] = [['0', '0', '27/32'], ['0', '0', '0'], ['-27/32', '0', '0']]
+  spider with 12 arms, cyclic orders 121221122121 and 212112211212: values 161141644624513239/268435456 and 161141644624513239/268435456, equal True
+  contractions of the 2 plane drawings: 2567.162109, 2565.026367, matching True
+=== spiders, with a center of degree k and pendant paths of lengths 1, 2
+  lengths (1, 2, 1, 1, 2, 2): hom(F,X) = psi(word in a, b), read in the cyclic order True
+  lengths (1, 1, 2, 1, 2, 2, 2, 1): hom(F,X) = psi(word in a, b), read in the cyclic order True
+  12 arms: w1 = 121221122121, w2 = 212112211212, palindromes True, least rotations or reversals 112122112212, 112122121122, inequivalent True
+  over M_2, for 5 random undirected real X: equal values True, real values True
+  exact polynomial identity Tr(U^2VUV^2) = Tr(V^2UVU^2), for generic 2 x 2 matrices U, V: True, with 54 monomials, while Tr(UUVV) = Tr(UVUV) False
+  the 2 words in a, b: ab ab ba ab ba ba = True, ba ba ab ba ab ab = True
+  over M_3, d(x) = pxp + 2qxq + 3rxr, with p, q, r the projections onto (1,0,0), (1,1,1), (1,2,0): exact values 95182132477879852334841856/43248779296875 and 95182136961212527950954496/43248779296875, different True
+  over M_3, random undirected real X: the 224 drawings of the spiders with 12 arms of lengths 1, 2, up to relabeling and reflection, give distinct values, smallest relative difference 1.0e-06
+  4 arms: 6 drawings up to relabeling and reflection, coincidences of values over M_2: []
+  8 arms: 30 drawings up to relabeling and reflection, coincidences of values over M_2: []
+  12 arms: 224 drawings up to relabeling and reflection, coincidences of values over M_2: [['112122112212', '112122121122']]

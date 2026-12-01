@@ -1,0 +1,8 @@
+=== V with blocks [2, 1]: P unital True, psi(d(1) .) stationary True
+=== V with blocks [2, 2]: P unital True, psi(d(1) .) stationary True
+=== V with blocks [3]: P unital True, psi(d(1) .) stationary True
+=== V with blocks [3, 1]: P unital True, psi(d(1) .) stationary True
+=== Weyl cycle on M_3: dim ker L = 3, ker L is a *-algebra True
+=== Weyl cycle on M_4: dim ker L = 4, ker L is a *-algebra True
+=== Weyl cycle on M_5: dim ker L = 5, ker L is a *-algebra True
+=== quantum square: P(sigma_y) = -sigma_y, P^m(sigma_y) = (-1)^m sigma_y True, Cesaro averages of P^m(x) -> psi(x)1/N True, e^(-tL) = e^(kt(P-1)) True

@@ -1,0 +1,17 @@
+=== M_2: Ad_A.Ad_B formula True, twirling True, commutation True, Cayley spectrum True (S = [(0, 1), (1, 0), (1, 1)]), simple real undirected True
+=== M_3: Ad_A.Ad_B formula True, twirling True, commutation True, Cayley spectrum True (S = [(0, 1), (0, 2), (1, 0), (1, 2), (2, 0), (2, 1)]), simple real undirected True
+=== M_4: Ad_A.Ad_B formula True, twirling True, commutation True, Cayley spectrum True (S = [(1, 0), (2, 0), (2, 2), (3, 0)]), simple real undirected True
+=== M_5: Ad_A.Ad_B formula True, twirling True, commutation True, Cayley spectrum True (S = [(0, 1), (0, 4), (2, 2), (3, 3)]), simple real undirected True
+=== quantum square on M_2, matrix in the basis e11, e12, e21, e22:
+      1   0   0   1
+      0  -1   1   0
+      0   1  -1   0
+      1   0   0   1
+  simple True, without loops True, real True, undirected True, valence 2 True
+  spectrum [-2.0, 0.0, 0.0, 2.0], components 1
+=== Weyl cycle on M_3: simple True, without loops True, valence 2 True, components 3 (expected n)
+    spectrum [-1.0, -1.0, -1.0, -1.0, -1.0, -1.0, 2.0, 2.0, 2.0]
+=== Weyl cycle on M_4: simple True, without loops True, valence 2 True, components 4 (expected n)
+    spectrum [-2.0, -2.0, -2.0, -2.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 2.0, 2.0, 2.0, 2.0]
+=== Weyl cycle on M_5: simple True, without loops True, valence 2 True, components 5 (expected n)
+    spectrum [-1.618, -1.618, -1.618, -1.618, -1.618, -1.618, -1.618, -1.618, -1.618, -1.618, 0.618, 0.618, 0.618, 0.618, 0.618, 0.618, 0.618, 0.618, 0.618, 0.618, 2.0, 2.0, 2.0, 2.0, 2.0]

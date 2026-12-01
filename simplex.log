@@ -1,0 +1,57 @@
+=== V with blocks [1, 1, 1], N = 3
+  S.S = S True, S# = S True, S* = S True, S.1 = 0 True
+  degree = (N-1)1 : True
+  completely positive : True
+  Laplacian = N - J : True
+  Kirchhoff number = 3, N^(N-2) = 3, equal True
+=== V with blocks [2], N = 4
+  S.S = S True, S# = S True, S* = S True, S.1 = 0 True
+  degree = (N-1)1 : True
+  completely positive : True
+  Laplacian = N - J : True
+  Kirchhoff number = 16, N^(N-2) = 16, equal True
+=== V with blocks [3], N = 9
+  S.S = S True, S# = S True, S* = S True, S.1 = 0 True
+  degree = (N-1)1 : True
+  completely positive : True
+  Laplacian = N - J : True
+  Kirchhoff number = 4782969, N^(N-2) = 4782969, equal True
+=== V with blocks [2, 1], N = 5
+  S.S = S True, S# = S True, S* = S True, S.1 = 0 True
+  degree = (N-1)1 : True
+  completely positive : True
+  Laplacian = N - J : True
+  Kirchhoff number = 125, N^(N-2) = 125, equal True
+=== V with blocks [2, 1, 1], N = 6
+  S.S = S True, S# = S True, S* = S True, S.1 = 0 True
+  degree = (N-1)1 : True
+  completely positive : True
+  Laplacian = N - J : True
+  Kirchhoff number = 1296, N^(N-2) = 1296, equal True
+=== V with blocks [2, 2], N = 8
+  S.S = S True, S# = S True, S* = S True, S.1 = 0 True
+  degree = (N-1)1 : True
+  completely positive : True
+  Laplacian = N - J : True
+  Kirchhoff number = 262144, N^(N-2) = 262144, equal True
+=== V with blocks [3, 1], N = 10
+  S.S = S True, S# = S True, S* = S True, S.1 = 0 True
+  degree = (N-1)1 : True
+  completely positive : True
+  Laplacian = N - J : True
+  Kirchhoff number = 100000000, N^(N-2) = 100000000, equal True
+=== V with blocks [3, 2, 1], N = 14
+  S.S = S True, S# = S True, S* = S True, S.1 = 0 True
+  degree = (N-1)1 : True
+  completely positive : True
+  Laplacian = N - J : True
+  Kirchhoff number = 56693912375296, N^(N-2) = 56693912375296, equal True
+=== complements: the isomorphism (M_N(C), o, #) = C(V) x C(V)^op, and simple real loopless d
+  blocks [2]: isomorphism for o and # True, random d simple, real, without loops True, also 1 o d = 0 True, complement simple, real, without loops True
+  blocks [3]: isomorphism for o and # True, random d simple, real, without loops True, also 1 o d = 0 True, complement simple, real, without loops True
+  blocks [2, 1]: isomorphism for o and # True, random d simple, real, without loops True, also 1 o d = 0 True, complement simple, real, without loops True
+  blocks [2, 2]: isomorphism for o and # True, random d simple, real, without loops True, also 1 o d = 0 True, complement simple, real, without loops True
+  M_2, d = (J-1) + 1 o y o (J-1), y random: d o d = d True, d o 1 = 0 True, d real False, 1 o d = 0 False, complement c o c = c False, c o c = 0 True
+=== M_2: p (J-1)(p) p = 1 p, for p = e_11 (expected n-1 = 1)
+=== M_3: p (J-1)(p) p = 2 p, for p = e_11 (expected n-1 = 2)
+=== M_4: p (J-1)(p) p = 3 p, for p = e_11 (expected n-1 = 3)

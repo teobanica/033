@@ -1,0 +1,13 @@
+diagonal C^2 in M_2: index [V:W] = 2, Markov True, E_W orthogonal projection True, E_W o E_W = E_W/[V:W] True, d_W = [V:W]E_W simple and real True, closure of 1, J, E_W has dimension 3
+diagonal C^3 in M_3: index [V:W] = 3, Markov True, E_W orthogonal projection True, E_W o E_W = E_W/[V:W] True, d_W = [V:W]E_W simple and real True, closure of 1, J, E_W has dimension 3
+diagonal embedding of M_2 into M_2 + M_2: index [V:W] = 2, Markov True, E_W orthogonal projection True, E_W o E_W = E_W/[V:W] True, d_W = [V:W]E_W simple and real True, closure of 1, J, E_W has dimension 3
+fibration with 2 fibers of size 2: index [V:W] = 2, Markov True, E_W orthogonal projection True, E_W o E_W = E_W/[V:W] True, d_W = [V:W]E_W simple and real True, closure of 1, J, E_W has dimension 3
+fibration with 3 fibers of size 2: index [V:W] = 2, Markov True, E_W orthogonal projection True, E_W o E_W = E_W/[V:W] True, d_W = [V:W]E_W simple and real True, closure of 1, J, E_W has dimension 3
+fibration with 2 fibers of size 3: index [V:W] = 3, Markov True, E_W orthogonal projection True, E_W o E_W = E_W/[V:W] True, d_W = [V:W]E_W simple and real True, closure of 1, J, E_W has dimension 3
+endpoint W = point over blocks [2]: 1, J, E_W span dimension 2
+endpoint W = V over blocks [2]: 1, J, E_W span dimension 2
+endpoint W = point over blocks [1, 2]: 1, J, E_W span dimension 2
+endpoint W = V over blocks [1, 2]: 1, J, E_W span dimension 2
+k = 2: Fuss-Catalan number 3, pairs sigma <= pi in NC(k), and ranks of the tensors for fibrations (fibers, size, pairs, rank): [(2, 2, 3, 3), (3, 3, 3, 3), (4, 4, 3, 3)]
+k = 3: Fuss-Catalan number 12, pairs sigma <= pi in NC(k), and ranks of the tensors for fibrations (fibers, size, pairs, rank): [(2, 2, 12, 10), (3, 3, 12, 12), (4, 4, 12, 12)]
+k = 4: Fuss-Catalan number 55, pairs sigma <= pi in NC(k), and ranks of the tensors for fibrations (fibers, size, pairs, rank): [(2, 2, 55, 35), (3, 3, 55, 55), (4, 4, 55, 55)]

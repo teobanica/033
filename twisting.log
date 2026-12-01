@@ -1,0 +1,62 @@
+=== Part 1: X_c over M_n versus the Cayley graph Y_c of Z_n^2
+ examples:
+  simplex / complete graph               n=2: same spectrum True, closure dimensions 2, 2
+  simplex / complete graph               n=3: same spectrum True, closure dimensions 2, 2
+  simplex / complete graph               n=4: same spectrum True, closure dimensions 2, 2
+  quantum square / square C_4            n=2: same spectrum True, closure dimensions 3, 3
+  Weyl cycle / n copies of C_n           n=3: same spectrum True, closure dimensions 3, 3
+  Weyl cycle / n copies of C_n           n=4: same spectrum True, closure dimensions 4, 4
+  Weyl cycle / n copies of C_n           n=5: same spectrum True, closure dimensions 4, 4
+  Weyl cycle / n copies of C_n           n=6: same spectrum True, closure dimensions 5, 5
+  directed Weyl cycle / n oriented n-cycles n=2: same spectrum True, closure dimensions 3, 3
+  directed Weyl cycle / n oriented n-cycles n=3: same spectrum True, closure dimensions 4, 4
+  directed Weyl cycle / n oriented n-cycles n=4: same spectrum True, closure dimensions 5, 5
+  directed Weyl cycle / n oriented n-cycles n=5: same spectrum True, closure dimensions 6, 6
+  directed Weyl cycle / n oriented n-cycles n=6: same spectrum True, closure dimensions 7, 7
+  J-nE / complete multipartite           n=2: same spectrum True, closure dimensions 3, 3
+  J-nE / complete multipartite           n=3: same spectrum True, closure dimensions 3, 3
+  J-nE / complete multipartite           n=4: same spectrum True, closure dimensions 3, 3
+  quantum torus / torus K_3 [] K_3       n=3: same spectrum True, closure dimensions 3, 3
+ random weights:
+  random weights, trial 0                n=2: same spectrum True, closure dimensions 4, 4
+  random weights, trial 1                n=2: same spectrum True, closure dimensions 3, 3
+  random weights, trial 2                n=2: same spectrum True, closure dimensions 4, 4
+  random weights, trial 0                n=3: same spectrum True, closure dimensions 5, 5
+  random weights, trial 1                n=3: same spectrum True, closure dimensions 4, 4
+  random weights, trial 2                n=3: same spectrum True, closure dimensions 9, 9
+  random weights, trial 0                n=4: same spectrum True, closure dimensions 3, 3
+  random weights, trial 1                n=4: same spectrum True, closure dimensions 9, 9
+  random weights, trial 2                n=4: same spectrum True, closure dimensions 16, 16
+ all comparisons agree: True
+
+=== Part 2: the quantum torus over M_3 versus the torus graph K_3 [] K_3
+ automorphism group K of the torus graph, by brute force over S_9: order 72
+ translations contained in K: True
+ all elements of K are affine: True, determinants: 36 times 1, 36 times -1
+ y_gh = 0 when F(g) != F(h): True
+ the bigrading projections are orthogonal projections, summing up to 1: True, True
+ y_gh has bidegree (g,h): True
+ bihomogeneous orthonormal basis of C(K): 72 elements, 33 bidegrees
+ twisted product associative (30 random checks): True
+ unit preserved: True
+ twisted algebra noncommutative: True
+ [y_gh][y_rs] != [y_rs][y_gh] for g=(0, 2), h=(0, 1), r=(1, 0), s=(1, 0): True, ratio omega^2 expected, found ratio (-0.5-0.866025j), omega^2 = (-0.5-0.866025j)
+ beta(U_h) beta(U_k) = theta(h,k) beta(U_h+k), so beta is multiplicative: True
+ beta(U_h)^* = beta(U_h^*), so beta is involutive: True
+ (psi x id) beta(U_h) = psi(U_h) 1, so beta preserves the trace: True
+ # is an involution: True, antimultiplicative (30 random checks): True
+ Delta is multiplicative for the twisted product (4 random checks on generators): True
+ Haar form h(x^# y) positive definite: True, Haar trace: True
+ center of dimension 40, commutator subspace of dimension 32, so 40 blocks; abelianization of dimension 36, the number of characters
+ block sizes: {1: 36, 3: 4}, so the algebra is C^36 + M_3(C)^4, total dimension 72
+ main character = number of fixed points: True
+ moments of the main character, twisted [1, 3, 15, 105, 861, 7503], classical [1, 3, 15, 105, 861, 7503]
+ fibers of k = (t,A) -> A: 8 fibers, f_(A,h) of bidegree (B_A h, h): True, f_(A,0) central idempotents of the twisted algebra: True
+ commutator bicharacter omega^((1 - det A) sigma(h,s)) inside each fiber: True
+ (det A, fiber dimension, center dimension): [(1, 9, 9), (1, 9, 9), (1, 9, 9), (1, 9, 9), (-1, 9, 1), (-1, 9, 1), (-1, 9, 1), (-1, 9, 1)]
+ so 4 commutative fibers C^9 and 4 fibers with trivial center, which are M_3(C): True
+
+=== Part 3: the classical automorphisms of the quantum torus over M_3
+ Ad_U, Ad_Lambda and Ad_F, with F the Fourier matrix, commute with d: True
+ they generate a group of order 36, all commuting with d: True
+ Ad_F has order 4, and this group is Z_3^2 x| Z_4, matching the 36 characters of the twisted algebra
